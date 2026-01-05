@@ -1,0 +1,353 @@
+2026-01-04 23:58:41 - consumer_service.config.logger - INFO - Loading configuration from: C:\Users\vijay\OneDrive\Desktop\ICRA_Project\Azure_Event_Grid\microservice\configuration_files\navigator.json
+2026-01-04 23:58:41 - consumer_service.config.logger - INFO - ✅ Configuration loaded successfully
+2026-01-04 23:58:41 - consumer_service.config.logger - INFO - Event-Driven Consumer Service initialized (webhook port: 5000)
+2026-01-04 23:58:57 - consumer_service.config.logger - INFO - Received 1 event(s)
+2026-01-04 23:58:57 - consumer_service.config.logger - INFO - 📧 Raw events:
+[
+  {
+    "topic": "/subscriptions/d07a8249-ec4b-49b8-883f-a0313834566b/resourceGroups/RG1/providers/Microsoft.Storage/storageAccounts/d2kteting",
+    "subject": "/blobServices/default/containers/marketdata/blobs/sales/sales_data_20260104_235855.csv",
+    "eventType": "Microsoft.Storage.BlobCreated",
+    "id": "d22a52c6-501e-0047-70a7-7dee15064426",
+    "data": {
+      "api": "PutBlob",
+      "clientRequestId": "3a5b791a-e99b-11f0-9920-00155dc842ea",
+      "requestId": "d22a52c6-501e-0047-70a7-7dee15000000",
+      "eTag": "0x8DE4BBF1F4D4C3E",
+      "contentType": "application/octet-stream",
+      "contentLength": 326,
+      "blobType": "BlockBlob",
+      "accessTier": "Default",
+      "url": "https://d2kteting.blob.core.windows.net/marketdata/sales/sales_data_20260104_235855.csv",
+      "sequencer": "0000000000000000000000000001D24700000000021f1fc2",
+      "storageDiagnostics": {
+        "batchId": "a2d690a4-1006-0046-00a7-7db1c9000000"
+      }
+    },
+    "dataVersion": "",
+    "metadataVersion": "1",
+    "eventTime": "2026-01-04T18:28:56.9185342Z"
+  }
+]
+2026-01-04 23:58:57 - consumer_service.config.logger - INFO - Processing blob: sales/sales_data_20260104_235855.csv from marketdata
+2026-01-04 23:58:57 - consumer_service.config.logger - INFO - Downloading blob: https://d2kteting.blob.core.windows.net/marketdata/sales/sales_data_20260104_235855.csv
+2026-01-04 23:58:57 - consumer_service.config.logger - INFO - Received 1 event(s)
+2026-01-04 23:58:57 - consumer_service.config.logger - INFO - 📧 Raw events:
+[
+  {
+    "topic": "/subscriptions/d07a8249-ec4b-49b8-883f-a0313834566b/resourceGroups/RG1/providers/Microsoft.Storage/storageAccounts/d2kteting",
+    "subject": "/blobServices/default/containers/marketdata/blobs/customers/customer_data_20260104_235857.csv",
+    "eventType": "Microsoft.Storage.BlobCreated",
+    "id": "d22a534a-501e-0047-67a7-7dee15064ae8",
+    "data": {
+      "api": "PutBlob",
+      "clientRequestId": "3b3cbd61-e99b-11f0-94e9-00155dc842ea",
+      "requestId": "d22a534a-501e-0047-67a7-7dee15000000",
+      "eTag": "0x8DE4BBF1F75DC72",
+      "contentType": "application/octet-stream",
+      "contentLength": 472,
+      "blobType": "BlockBlob",
+      "accessTier": "Default",
+      "url": "https://d2kteting.blob.core.windows.net/marketdata/customers/customer_data_20260104_235857.csv",
+      "sequencer": "0000000000000000000000000001D24700000000021f1fca",
+      "storageDiagnostics": {
+        "batchId": "a2d690a4-1006-0046-00a7-7db1c9000000"
+      }
+    },
+    "dataVersion": "",
+    "metadataVersion": "1",
+    "eventTime": "2026-01-04T18:28:57.1853643Z"
+  }
+]
+2026-01-04 23:58:57 - consumer_service.config.logger - INFO - Processing blob: customers/customer_data_20260104_235857.csv from marketdata
+2026-01-04 23:58:57 - consumer_service.config.logger - INFO - Downloading blob: https://d2kteting.blob.core.windows.net/marketdata/customers/customer_data_20260104_235857.csv
+2026-01-04 23:58:59 - consumer_service.config.logger - INFO - ✅ Blob downloaded successfully (326 bytes)
+2026-01-04 23:58:59 - consumer_service.config.logger - INFO - Parsing CSV content
+2026-01-04 23:58:59 - consumer_service.config.logger - INFO - ✅ Parsed 5 rows from CSV
+2026-01-04 23:58:59 - consumer_service.config.logger - INFO - ✅ Blob downloaded successfully (472 bytes)
+2026-01-04 23:58:59 - consumer_service.config.logger - INFO - Parsing CSV content
+2026-01-04 23:58:59 - consumer_service.config.logger - INFO - ✅ Parsed 5 rows from CSV
+2026-01-04 23:58:59 - consumer_service.config.logger - INFO - ✅ Inserted 5/5 rows into dbo.customers
+2026-01-04 23:58:59 - consumer_service.config.logger - INFO - ✅ Inserted 5 rows into dbo.customers
+2026-01-04 23:58:59 - consumer_service.config.logger - INFO - ✅ Inserted 5/5 rows into dbo.sales_data
+2026-01-04 23:58:59 - consumer_service.config.logger - INFO - ✅ Inserted 5 rows into dbo.sales_data
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - Received 1 event(s)
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - 📧 Raw events:
+[
+  {
+    "topic": "/subscriptions/d07a8249-ec4b-49b8-883f-a0313834566b/resourceGroups/RG1/providers/Microsoft.Storage/storageAccounts/d2kteting",
+    "subject": "/blobServices/default/containers/marketdata/blobs/customers/customer_data_20260104_235902.csv",
+    "eventType": "Microsoft.Storage.BlobCreated",
+    "id": "d22a5df0-501e-0047-07a8-7dee1506d797",
+    "data": {
+      "api": "PutBlob",
+      "clientRequestId": "3e8b2581-e99b-11f0-a46c-00155dc842ea",
+      "requestId": "d22a5df0-501e-0047-07a8-7dee15000000",
+      "eTag": "0x8DE4BBF22C4D414",
+      "contentType": "application/octet-stream",
+      "contentLength": 472,
+      "blobType": "BlockBlob",
+      "accessTier": "Default",
+      "url": "https://d2kteting.blob.core.windows.net/marketdata/customers/customer_data_20260104_235902.csv",
+      "sequencer": "0000000000000000000000000001D24700000000021f2137",
+      "storageDiagnostics": {
+        "batchId": "a2d69f0b-1006-0046-00a8-7db1c9000000"
+      }
+    },
+    "dataVersion": "",
+    "metadataVersion": "1",
+    "eventTime": "2026-01-04T18:29:02.7360501Z"
+  }
+]
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - Processing blob: customers/customer_data_20260104_235902.csv from marketdata
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - Downloading blob: https://d2kteting.blob.core.windows.net/marketdata/customers/customer_data_20260104_235902.csv
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - Received 1 event(s)
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - 📧 Raw events:
+[
+  {
+    "topic": "/subscriptions/d07a8249-ec4b-49b8-883f-a0313834566b/resourceGroups/RG1/providers/Microsoft.Storage/storageAccounts/d2kteting",
+    "subject": "/blobServices/default/containers/marketdata/blobs/sales/sales_data_20260104_235902.csv",
+    "eventType": "Microsoft.Storage.BlobCreated",
+    "id": "d22a5d4a-501e-0047-70a8-7dee1506d12e",
+    "data": {
+      "api": "PutBlob",
+      "clientRequestId": "3e6226df-e99b-11f0-b530-00155dc842ea",
+      "requestId": "d22a5d4a-501e-0047-70a8-7dee15000000",
+      "eTag": "0x8DE4BBF229B339F",
+      "contentType": "application/octet-stream",
+      "contentLength": 326,
+      "blobType": "BlockBlob",
+      "accessTier": "Default",
+      "url": "https://d2kteting.blob.core.windows.net/marketdata/sales/sales_data_20260104_235902.csv",
+      "sequencer": "0000000000000000000000000001D24700000000021f212a",
+      "storageDiagnostics": {
+        "batchId": "a2d69f0b-1006-0046-00a8-7db1c9000000"
+      }
+    },
+    "dataVersion": "",
+    "metadataVersion": "1",
+    "eventTime": "2026-01-04T18:29:02.4632445Z"
+  }
+]
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - Processing blob: sales/sales_data_20260104_235902.csv from marketdata
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - Downloading blob: https://d2kteting.blob.core.windows.net/marketdata/sales/sales_data_20260104_235902.csv
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - ✅ Blob downloaded successfully (472 bytes)
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - Parsing CSV content
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - ✅ Parsed 5 rows from CSV
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - ✅ Blob downloaded successfully (326 bytes)
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - Parsing CSV content
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - ✅ Parsed 5 rows from CSV
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - ✅ Inserted 5/5 rows into dbo.customers
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - ✅ Inserted 5 rows into dbo.customers
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - ✅ Inserted 5/5 rows into dbo.sales_data
+2026-01-04 23:59:03 - consumer_service.config.logger - INFO - ✅ Inserted 5 rows into dbo.sales_data
+2026-01-04 23:59:08 - consumer_service.config.logger - INFO - Received 1 event(s)
+2026-01-04 23:59:08 - consumer_service.config.logger - INFO - 📧 Raw events:
+[
+  {
+    "topic": "/subscriptions/d07a8249-ec4b-49b8-883f-a0313834566b/resourceGroups/RG1/providers/Microsoft.Storage/storageAccounts/d2kteting",
+    "subject": "/blobServices/default/containers/marketdata/blobs/customers/customer_data_20260104_235908.csv",
+    "eventType": "Microsoft.Storage.BlobCreated",
+    "id": "d22a68d9-501e-0047-6aa8-7dee150668b0",
+    "data": {
+      "api": "PutBlob",
+      "clientRequestId": "41d8ad42-e99b-11f0-bd61-00155dc842ea",
+      "requestId": "d22a68d9-501e-0047-6aa8-7dee15000000",
+      "eTag": "0x8DE4BBF2611D215",
+      "contentType": "application/octet-stream",
+      "contentLength": 472,
+      "blobType": "BlockBlob",
+      "accessTier": "Default",
+      "url": "https://d2kteting.blob.core.windows.net/marketdata/customers/customer_data_20260104_235908.csv",
+      "sequencer": "0000000000000000000000000001D24700000000021f217f",
+      "storageDiagnostics": {
+        "batchId": "a2d6adce-1006-0046-00a8-7db1c9000000"
+      }
+    },
+    "dataVersion": "",
+    "metadataVersion": "1",
+    "eventTime": "2026-01-04T18:29:08.2727957Z"
+  }
+]
+2026-01-04 23:59:08 - consumer_service.config.logger - INFO - Processing blob: customers/customer_data_20260104_235908.csv from marketdata
+2026-01-04 23:59:08 - consumer_service.config.logger - INFO - Downloading blob: https://d2kteting.blob.core.windows.net/marketdata/customers/customer_data_20260104_235908.csv
+2026-01-04 23:59:08 - consumer_service.config.logger - INFO - Received 1 event(s)
+2026-01-04 23:59:08 - consumer_service.config.logger - INFO - 📧 Raw events:
+[
+  {
+    "topic": "/subscriptions/d07a8249-ec4b-49b8-883f-a0313834566b/resourceGroups/RG1/providers/Microsoft.Storage/storageAccounts/d2kteting",
+    "subject": "/blobServices/default/containers/marketdata/blobs/sales/sales_data_20260104_235907.csv",
+    "eventType": "Microsoft.Storage.BlobCreated",
+    "id": "d22a683f-501e-0047-65a8-7dee15066251",
+    "data": {
+      "api": "PutBlob",
+      "clientRequestId": "41af585e-e99b-11f0-b89f-00155dc842ea",
+      "requestId": "d22a683f-501e-0047-65a8-7dee15000000",
+      "eTag": "0x8DE4BBF25E8A64D",
+      "contentType": "application/octet-stream",
+      "contentLength": 326,
+      "blobType": "BlockBlob",
+      "accessTier": "Default",
+      "url": "https://d2kteting.blob.core.windows.net/marketdata/sales/sales_data_20260104_235907.csv",
+      "sequencer": "0000000000000000000000000001D24700000000021f2175",
+      "storageDiagnostics": {
+        "batchId": "a2d6adce-1006-0046-00a8-7db1c9000000"
+      }
+    },
+    "dataVersion": "",
+    "metadataVersion": "1",
+    "eventTime": "2026-01-04T18:29:08.0029773Z"
+  }
+]
+2026-01-04 23:59:08 - consumer_service.config.logger - INFO - Processing blob: sales/sales_data_20260104_235907.csv from marketdata
+2026-01-04 23:59:08 - consumer_service.config.logger - INFO - Downloading blob: https://d2kteting.blob.core.windows.net/marketdata/sales/sales_data_20260104_235907.csv
+2026-01-04 23:59:09 - consumer_service.config.logger - INFO - ✅ Blob downloaded successfully (472 bytes)
+2026-01-04 23:59:09 - consumer_service.config.logger - INFO - Parsing CSV content
+2026-01-04 23:59:09 - consumer_service.config.logger - INFO - ✅ Parsed 5 rows from CSV
+2026-01-04 23:59:09 - consumer_service.config.logger - INFO - ✅ Blob downloaded successfully (326 bytes)
+2026-01-04 23:59:09 - consumer_service.config.logger - INFO - ✅ Inserted 5/5 rows into dbo.customers
+2026-01-04 23:59:09 - consumer_service.config.logger - INFO - ✅ Inserted 5 rows into dbo.customers
+2026-01-04 23:59:09 - consumer_service.config.logger - INFO - Parsing CSV content
+2026-01-04 23:59:09 - consumer_service.config.logger - INFO - ✅ Parsed 5 rows from CSV
+2026-01-04 23:59:09 - consumer_service.config.logger - INFO - ✅ Inserted 5/5 rows into dbo.sales_data
+2026-01-04 23:59:09 - consumer_service.config.logger - INFO - ✅ Inserted 5 rows into dbo.sales_data
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - Received 1 event(s)
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - 📧 Raw events:
+[
+  {
+    "topic": "/subscriptions/d07a8249-ec4b-49b8-883f-a0313834566b/resourceGroups/RG1/providers/Microsoft.Storage/storageAccounts/d2kteting",
+    "subject": "/blobServices/default/containers/marketdata/blobs/customers/customer_data_20260104_235913.csv",
+    "eventType": "Microsoft.Storage.BlobCreated",
+    "id": "d22a7417-501e-0047-0fa8-7dee15060943",
+    "data": {
+      "api": "PutBlob",
+      "clientRequestId": "4524badf-e99b-11f0-b736-00155dc842ea",
+      "requestId": "d22a7417-501e-0047-0fa8-7dee15000000",
+      "eTag": "0x8DE4BBF295DBFD3",
+      "contentType": "application/octet-stream",
+      "contentLength": 472,
+      "blobType": "BlockBlob",
+      "accessTier": "Default",
+      "url": "https://d2kteting.blob.core.windows.net/marketdata/customers/customer_data_20260104_235913.csv",
+      "sequencer": "0000000000000000000000000001D24700000000021f21e4",
+      "storageDiagnostics": {
+        "batchId": "a2d6cad4-1006-0046-00a8-7db1c9000000"
+      }
+    },
+    "dataVersion": "",
+    "metadataVersion": "1",
+    "eventTime": "2026-01-04T18:29:13.8035667Z"
+  }
+]
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - Processing blob: customers/customer_data_20260104_235913.csv from marketdata
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - Downloading blob: https://d2kteting.blob.core.windows.net/marketdata/customers/customer_data_20260104_235913.csv
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - Received 1 event(s)
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - 📧 Raw events:
+[
+  {
+    "topic": "/subscriptions/d07a8249-ec4b-49b8-883f-a0313834566b/resourceGroups/RG1/providers/Microsoft.Storage/storageAccounts/d2kteting",
+    "subject": "/blobServices/default/containers/marketdata/blobs/sales/sales_data_20260104_235913.csv",
+    "eventType": "Microsoft.Storage.BlobCreated",
+    "id": "d22a7378-501e-0047-0ba8-7dee15060298",
+    "data": {
+      "api": "PutBlob",
+      "clientRequestId": "44fc98c1-e99b-11f0-99ad-00155dc842ea",
+      "requestId": "d22a7378-501e-0047-0ba8-7dee15000000",
+      "eTag": "0x8DE4BBF2935A447",
+      "contentType": "application/octet-stream",
+      "contentLength": 326,
+      "blobType": "BlockBlob",
+      "accessTier": "Default",
+      "url": "https://d2kteting.blob.core.windows.net/marketdata/sales/sales_data_20260104_235913.csv",
+      "sequencer": "0000000000000000000000000001D24700000000021f21dc",
+      "storageDiagnostics": {
+        "batchId": "a2d6cad4-1006-0046-00a8-7db1c9000000"
+      }
+    },
+    "dataVersion": "",
+    "metadataVersion": "1",
+    "eventTime": "2026-01-04T18:29:13.5417138Z"
+  }
+]
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - Processing blob: sales/sales_data_20260104_235913.csv from marketdata
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - Downloading blob: https://d2kteting.blob.core.windows.net/marketdata/sales/sales_data_20260104_235913.csv
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - ✅ Blob downloaded successfully (472 bytes)
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - Parsing CSV content
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - ✅ Parsed 5 rows from CSV
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - ✅ Inserted 5/5 rows into dbo.customers
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - ✅ Inserted 5 rows into dbo.customers
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - ✅ Blob downloaded successfully (326 bytes)
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - Parsing CSV content
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - ✅ Parsed 5 rows from CSV
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - ✅ Inserted 5/5 rows into dbo.sales_data
+2026-01-04 23:59:14 - consumer_service.config.logger - INFO - ✅ Inserted 5 rows into dbo.sales_data
+2026-01-04 23:59:19 - consumer_service.config.logger - INFO - Received 1 event(s)
+2026-01-04 23:59:19 - consumer_service.config.logger - INFO - 📧 Raw events:
+[
+  {
+    "topic": "/subscriptions/d07a8249-ec4b-49b8-883f-a0313834566b/resourceGroups/RG1/providers/Microsoft.Storage/storageAccounts/d2kteting",
+    "subject": "/blobServices/default/containers/marketdata/blobs/customers/customer_data_20260104_235919.csv",
+    "eventType": "Microsoft.Storage.BlobCreated",
+    "id": "d22a7ec9-501e-0047-74a8-7dee15068e97",
+    "data": {
+      "api": "PutBlob",
+      "clientRequestId": "48734010-e99b-11f0-b776-00155dc842ea",
+      "requestId": "d22a7ec9-501e-0047-74a8-7dee15000000",
+      "eTag": "0x8DE4BBF2CAC1BD5",
+      "contentType": "application/octet-stream",
+      "contentLength": 472,
+      "blobType": "BlockBlob",
+      "accessTier": "Default",
+      "url": "https://d2kteting.blob.core.windows.net/marketdata/customers/customer_data_20260104_235919.csv",
+      "sequencer": "0000000000000000000000000001D24700000000021f2253",
+      "storageDiagnostics": {
+        "batchId": "a2d6d836-1006-0046-00a8-7db1c9000000"
+      }
+    },
+    "dataVersion": "",
+    "metadataVersion": "1",
+    "eventTime": "2026-01-04T18:29:19.351263Z"
+  }
+]
+2026-01-04 23:59:19 - consumer_service.config.logger - INFO - Processing blob: customers/customer_data_20260104_235919.csv from marketdata
+2026-01-04 23:59:19 - consumer_service.config.logger - INFO - Downloading blob: https://d2kteting.blob.core.windows.net/marketdata/customers/customer_data_20260104_235919.csv
+2026-01-04 23:59:19 - consumer_service.config.logger - INFO - Received 1 event(s)
+2026-01-04 23:59:19 - consumer_service.config.logger - INFO - 📧 Raw events:
+[
+  {
+    "topic": "/subscriptions/d07a8249-ec4b-49b8-883f-a0313834566b/resourceGroups/RG1/providers/Microsoft.Storage/storageAccounts/d2kteting",
+    "subject": "/blobServices/default/containers/marketdata/blobs/sales/sales_data_20260104_235919.csv",
+    "eventType": "Microsoft.Storage.BlobCreated",
+    "id": "d22a7e46-501e-0047-0fa8-7dee150687a7",
+    "data": {
+      "api": "PutBlob",
+      "clientRequestId": "4848999d-e99b-11f0-8b05-00155dc842ea",
+      "requestId": "d22a7e46-501e-0047-0fa8-7dee15000000",
+      "eTag": "0x8DE4BBF2C8364B9",
+      "contentType": "application/octet-stream",
+      "contentLength": 326,
+      "blobType": "BlockBlob",
+      "accessTier": "Default",
+      "url": "https://d2kteting.blob.core.windows.net/marketdata/sales/sales_data_20260104_235919.csv",
+      "sequencer": "0000000000000000000000000001D24700000000021f224b",
+      "storageDiagnostics": {
+        "batchId": "a2d6d836-1006-0046-00a8-7db1c9000000"
+      }
+    },
+    "dataVersion": "",
+    "metadataVersion": "1",
+    "eventTime": "2026-01-04T18:29:19.0844317Z"
+  }
+]
+2026-01-04 23:59:19 - consumer_service.config.logger - INFO - Processing blob: sales/sales_data_20260104_235919.csv from marketdata
+2026-01-04 23:59:19 - consumer_service.config.logger - INFO - Downloading blob: https://d2kteting.blob.core.windows.net/marketdata/sales/sales_data_20260104_235919.csv
+2026-01-04 23:59:20 - consumer_service.config.logger - INFO - ✅ Blob downloaded successfully (472 bytes)
+2026-01-04 23:59:20 - consumer_service.config.logger - INFO - ✅ Blob downloaded successfully (326 bytes)
+2026-01-04 23:59:20 - consumer_service.config.logger - INFO - Parsing CSV content
+2026-01-04 23:59:20 - consumer_service.config.logger - INFO - Parsing CSV content
+2026-01-04 23:59:20 - consumer_service.config.logger - INFO - ✅ Parsed 5 rows from CSV
+2026-01-04 23:59:20 - consumer_service.config.logger - INFO - ✅ Parsed 5 rows from CSV
+2026-01-04 23:59:20 - consumer_service.config.logger - INFO - ✅ Inserted 5/5 rows into dbo.customers
+2026-01-04 23:59:20 - consumer_service.config.logger - INFO - ✅ Inserted 5/5 rows into dbo.sales_data
+2026-01-04 23:59:20 - consumer_service.config.logger - INFO - ✅ Inserted 5 rows into dbo.customers
+2026-01-04 23:59:20 - consumer_service.config.logger - INFO - ✅ Inserted 5 rows into dbo.sales_data

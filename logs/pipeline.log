@@ -1,0 +1,77 @@
+2025-12-15 12:00:26,266 - src.utils.file_watcher - INFO - [main.py:80] - Found navigator.json at: C:\Users\vijay\OneDrive\Desktop\ICRA_Project\Pipelines_CSV\PipelinesAPI_Latest\microservice\configuration_files\navigator.json
+2025-12-31 12:12:07,016 - src.storage.blob_manager - INFO - [main.py:94] - Found navigator.json at: C:\Users\vijay\OneDrive\Desktop\ICRA_Project\Azure_Event_Grid\microservice\configuration_files\navigator.json
+2025-12-31 12:12:07,149 - src.storage.blob_manager - INFO - [blob_manager.py:46] - Blob Storage Client initialized successfully
+2025-12-31 12:12:07,150 - src.storage.blob_manager - INFO - [blob_consumer.py:58] - Blob Consumer initialized
+2025-12-31 12:12:07,150 - src.storage.blob_manager - INFO - [main.py:81] - Consumer Service initialized successfully (poll_interval=30s)
+2025-12-31 12:12:07,151 - src.storage.blob_manager - INFO - [main.py:323] - Starting continuous monitoring (poll interval: 30s)
+2025-12-31 12:12:07,151 - src.storage.blob_manager - INFO - [main.py:324] - Press Ctrl+C to stop the service
+
+2025-12-31 12:12:07,152 - src.storage.blob_manager - INFO - [main.py:331] - 
+[CYCLE 1] Checking for new files at 2025-12-31 12:12:07
+2025-12-31 12:12:08,795 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'sales-container'
+2025-12-31 12:12:08,796 - src.storage.blob_manager - INFO - [main.py:351] -   - sales_data: No new files
+2025-12-31 12:12:09,075 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'customer-container'
+2025-12-31 12:12:09,076 - src.storage.blob_manager - INFO - [main.py:351] -   - customer_data: No new files
+2025-12-31 12:12:09,076 - src.storage.blob_manager - INFO - [main.py:358] - [CYCLE 1] Completed in 1.92s - New files: 0
+2025-12-31 12:12:09,077 - src.storage.blob_manager - INFO - [main.py:364] - Waiting 30s until next check...
+2025-12-31 12:12:39,077 - src.storage.blob_manager - INFO - [main.py:331] - 
+[CYCLE 2] Checking for new files at 2025-12-31 12:12:39
+2025-12-31 12:12:39,368 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'sales-container'
+2025-12-31 12:12:39,369 - src.storage.blob_manager - INFO - [main.py:351] -   - sales_data: No new files
+2025-12-31 12:12:39,672 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'customer-container'
+2025-12-31 12:12:39,675 - src.storage.blob_manager - INFO - [main.py:351] -   - customer_data: No new files
+2025-12-31 12:12:39,675 - src.storage.blob_manager - INFO - [main.py:358] - [CYCLE 2] Completed in 0.60s - New files: 0
+2025-12-31 12:12:39,676 - src.storage.blob_manager - INFO - [main.py:364] - Waiting 30s until next check...
+2025-12-31 12:13:09,677 - src.storage.blob_manager - INFO - [main.py:331] - 
+[CYCLE 3] Checking for new files at 2025-12-31 12:13:09
+2025-12-31 12:13:09,958 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'sales-container'
+2025-12-31 12:13:09,958 - src.storage.blob_manager - INFO - [main.py:351] -   - sales_data: No new files
+2025-12-31 12:13:10,290 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'customer-container'
+2025-12-31 12:13:10,291 - src.storage.blob_manager - INFO - [main.py:351] -   - customer_data: No new files
+2025-12-31 12:13:10,291 - src.storage.blob_manager - INFO - [main.py:358] - [CYCLE 3] Completed in 0.61s - New files: 0
+2025-12-31 12:13:10,292 - src.storage.blob_manager - INFO - [main.py:364] - Waiting 30s until next check...
+2025-12-31 12:13:40,292 - src.storage.blob_manager - INFO - [main.py:331] - 
+[CYCLE 4] Checking for new files at 2025-12-31 12:13:40
+2025-12-31 12:13:40,603 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'sales-container'
+2025-12-31 12:13:40,604 - src.storage.blob_manager - INFO - [main.py:351] -   - sales_data: No new files
+2025-12-31 12:13:40,911 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'customer-container'
+2025-12-31 12:13:40,912 - src.storage.blob_manager - INFO - [main.py:351] -   - customer_data: No new files
+2025-12-31 12:13:40,913 - src.storage.blob_manager - INFO - [main.py:358] - [CYCLE 4] Completed in 0.62s - New files: 0
+2025-12-31 12:13:40,913 - src.storage.blob_manager - INFO - [main.py:364] - Waiting 30s until next check...
+2025-12-31 12:14:10,914 - src.storage.blob_manager - INFO - [main.py:331] - 
+[CYCLE 5] Checking for new files at 2025-12-31 12:14:10
+2025-12-31 12:14:11,219 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'sales-container'
+2025-12-31 12:14:11,221 - src.storage.blob_manager - INFO - [main.py:351] -   - sales_data: No new files
+2025-12-31 12:14:11,527 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'customer-container'
+2025-12-31 12:14:11,528 - src.storage.blob_manager - INFO - [main.py:351] -   - customer_data: No new files
+2025-12-31 12:14:11,529 - src.storage.blob_manager - INFO - [main.py:358] - [CYCLE 5] Completed in 0.61s - New files: 0
+2025-12-31 12:14:11,529 - src.storage.blob_manager - INFO - [main.py:364] - Waiting 30s until next check...
+2025-12-31 12:14:41,530 - src.storage.blob_manager - INFO - [main.py:331] - 
+[CYCLE 6] Checking for new files at 2025-12-31 12:14:41
+2025-12-31 12:14:41,823 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'sales-container'
+2025-12-31 12:14:41,823 - src.storage.blob_manager - INFO - [main.py:351] -   - sales_data: No new files
+2025-12-31 12:14:42,101 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'customer-container'
+2025-12-31 12:14:42,101 - src.storage.blob_manager - INFO - [main.py:351] -   - customer_data: No new files
+2025-12-31 12:14:42,103 - src.storage.blob_manager - INFO - [main.py:358] - [CYCLE 6] Completed in 0.57s - New files: 0
+2025-12-31 12:14:42,105 - src.storage.blob_manager - INFO - [main.py:364] - Waiting 30s until next check...
+2025-12-31 12:15:12,107 - src.storage.blob_manager - INFO - [main.py:331] - 
+[CYCLE 7] Checking for new files at 2025-12-31 12:15:12
+2025-12-31 12:15:12,396 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'sales-container'
+2025-12-31 12:15:12,397 - src.storage.blob_manager - INFO - [main.py:351] -   - sales_data: No new files
+2025-12-31 12:15:12,684 - src.storage.blob_manager - INFO - [blob_manager.py:83] - Found 0 blobs in container 'customer-container'
+2025-12-31 12:15:12,711 - src.storage.blob_manager - INFO - [main.py:351] -   - customer_data: No new files
+2025-12-31 12:15:12,713 - src.storage.blob_manager - INFO - [main.py:358] - [CYCLE 7] Completed in 0.61s - New files: 0
+2025-12-31 12:15:12,713 - src.storage.blob_manager - INFO - [main.py:364] - Waiting 30s until next check...
+2025-12-31 12:15:20,859 - src.storage.blob_manager - INFO - [main.py:378] - Continuous monitoring stopped
+2025-12-31 12:15:20,861 - src.storage.blob_manager - INFO - [blob_manager.py:220] - Blob Storage Client closed
+2025-12-31 12:15:20,862 - src.storage.blob_manager - INFO - [main.py:384] - Consumer Service cleanup completed
+2025-12-31 12:15:42,720 - src.storage.blob_manager - ERROR - [main.py:457] - Fatal error in ConsumerService: 'ConsumerService' object has no attribute 'cleanup'
+2025-12-31 12:15:42,751 - src.storage.blob_manager - INFO - [blob_manager.py:220] - Blob Storage Client closed
+2025-12-31 12:16:09,435 - src.storage.blob_manager - INFO - [main_event_driven.py:99] - Found navigator.json at: C:\Users\vijay\OneDrive\Desktop\ICRA_Project\Azure_Event_Grid\microservice\configuration_files\navigator.json
+2025-12-31 12:16:09,516 - src.storage.blob_manager - INFO - [blob_manager.py:46] - Blob Storage Client initialized successfully
+2025-12-31 12:16:09,517 - src.storage.blob_manager - INFO - [blob_consumer.py:58] - Blob Consumer initialized
+2025-12-31 12:16:09,517 - src.storage.blob_manager - INFO - [main_event_driven.py:86] - Event-Driven Consumer Service initialized (webhook port: 5000)
+2025-12-31 12:40:22,778 - src.storage.blob_manager - INFO - [main.py:99] - Found navigator.json at: C:\Users\vijay\OneDrive\Desktop\ICRA_Project\Azure_Event_Grid\microservice\configuration_files\navigator.json
+2025-12-31 12:40:22,916 - src.storage.blob_manager - INFO - [blob_manager.py:46] - Blob Storage Client initialized successfully
+2025-12-31 12:40:22,916 - src.storage.blob_manager - INFO - [blob_consumer.py:58] - Blob Consumer initialized
+2025-12-31 12:40:22,917 - src.storage.blob_manager - INFO - [main.py:86] - Event-Driven Consumer Service initialized (webhook port: 5000)

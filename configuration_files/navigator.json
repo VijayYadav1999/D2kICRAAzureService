@@ -1,0 +1,66 @@
+{
+  "version": "4.0",
+  "description": "Blob Storage Consumer Configuration - Optimized nested structure for efficient lookup by container > folder path",
+  "_comments": {
+    "paths": "Nested structure: container_name > folder_path > configuration",
+    "folder_path": "Folder path within container (e.g., 'sales/', 'customers/')",
+    "file_pattern": "Regex pattern to match blob filenames",
+    "schema_mapping": "Maps CSV column names to database table column names"
+  },
+  "paths": {
+    "marketdata": {
+      "sales/": {
+        "name": "sales_data",
+        "file_pattern": "sales_data.*\\.csv$",
+        "database": "mohit",
+        "table_name": "dbo.sales_data",
+        "schema_mapping": {
+          "id": "id",
+          "product": "product_name",
+          "quantity": "qty",
+          "price": "unit_price",
+          "category": "product_category",
+          "region": "sales_region",
+          "date": "sale_date",
+          "amount": "total_amount"
+        },
+        "enabled": true
+      },
+      "customers/": {
+        "name": "customer_data",
+        "file_pattern": "customer_data.*\\.csv$",
+        "database": "mayank",
+        "table_name": "dbo.customers",
+        "schema_mapping": {
+          "id": "id",
+          "name": "customer_name",
+          "email": "customer_email",
+          "phone": "phone_number",
+          "city": "customer_city",
+          "country": "customer_country",
+          "signup_date": "registration_date",
+          "status": "customer_status"
+        },
+        "enabled": true
+      }
+    }
+  },
+  "databases": {
+    "mohit": {
+      "server": "VIJAYPC\\SQLEXPRESS",
+      "database": "dbemarketing",
+      "driver": "ODBC Driver 17 for SQL Server",
+      "trusted_connection": true,
+      "encrypt": false,
+      "trust_server_certificate": true
+    },
+    "mayank": {
+      "server": "VIJAYPC\\SQLEXPRESS",
+      "database": "dbemarketing",
+      "driver": "ODBC Driver 17 for SQL Server",
+      "trusted_connection": true,
+      "encrypt": false,
+      "trust_server_certificate": true
+    }
+  }
+}
